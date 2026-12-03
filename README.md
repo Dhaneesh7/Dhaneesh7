@@ -27,5 +27,4 @@
 ## 💡 Currently Learning
 - improving Full stack development,mern
 - learning new skills 
-- learning python
 - updating knowledge 
